@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - SBB3 LMS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #fdf2f8, transparent), radial-gradient(circle at bottom left, #eff6ff, transparent);
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 min-h-screen hero-gradient flex items-center justify-center p-6">
+    <div class="w-full max-w-[480px]">
+        <div class="bg-white/80 backdrop-blur-xl border border-white shadow-2xl rounded-[32px] p-8 md:p-12">
+            <div class="flex items-center space-x-2 justify-center mb-8">
+                <div class="bg-blue-600 p-2 rounded-xl text-white">
+                    <i data-lucide="library" class="w-6 h-6"></i>
+                </div>
+                <span class="text-2xl font-extrabold tracking-tight">SBB3 <span class="text-blue-600">LMS</span></span>
+            </div>
+
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-slate-900 tracking-tight">Welcome Back</h2>
+                <p class="text-slate-500 mt-2">Enter your credentials to access your portal</p>
+            </div>
+
+            <form action="LoginServlet" method="post" class="space-y-6">
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 mb-2 ml-1" for="email">Email Address</label>
+                    <div class="relative group">
+                        <div
+                            class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400 group-focus-within:text-blue-600 transition-colors">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                        </div>
+                        <input type="email" id="email" name="email" required
+                            class="w-full pl-11 pr-4 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-600/20 focus:border-blue-600 transition-all"
+                            placeholder="name@example.com">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 mb-2 ml-1" for="pass">Password</label>
+                    <div class="relative group">
+                        <div
+                            class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400 group-focus-within:text-blue-600 transition-colors">
+                            <i data-lucide="lock" class="w-5 h-5"></i>
+                        </div>
+                        <input type="password" id="pass" name="pass" required
+                            class="w-full pl-11 pr-4 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-600/20 focus:border-blue-600 transition-all"
+                            placeholder="••••••••">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 mb-2 ml-1" for="role">Access Level</label>
+                    <div class="relative group">
+                        <div
+                            class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400 group-focus-within:text-blue-600 transition-colors">
+                            <i data-lucide="shield" class="w-5 h-5"></i>
+                        </div>
+                        <select id="role" name="role" required
+                            class="w-full pl-11 pr-4 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-600/20 focus:border-blue-600 transition-all appearance-none cursor-pointer">
+                            <option value="Student">Student</option>
+                            <option value="Faculty">Faculty</option>
+                            <option value="Librarian">Librarian</option>
+                        </select>
+                        <div
+                            class="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none text-slate-400">
+                            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-2">
+                    <button type="submit"
+                        class="w-full bg-blue-600 text-white py-4 rounded-2xl font-bold hover:bg-blue-700 transition-all shadow-xl shadow-blue-200 transform hover:-translate-y-0.5 active:scale-[0.98]">
+                        Sign In
+                    </button>
+                </div>
+            </form>
+
+            <p class="text-center mt-10 text-slate-500 font-medium">
+                New user? <a href="Register.html" class="text-blue-600 font-bold hover:underline">Create an account</a>
+            </p>
+        </div>
+
+        <div class="mt-8 text-center text-slate-400 text-xs font-semibold tracking-wider uppercase">
+            &copy; 2026 SBB3 LMS Portal
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

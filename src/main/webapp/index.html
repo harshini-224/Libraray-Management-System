@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBB3 LMS - Modern Library Experience</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #fdf2f8, transparent), radial-gradient(circle at bottom left, #eff6ff, transparent);
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 min-h-screen hero-gradient flex flex-col">
+    <!-- Navigation -->
+    <nav class="p-6 flex justify-between items-center max-w-7xl mx-auto w-full">
+        <div class="flex items-center space-x-2">
+            <div class="bg-blue-600 p-2 rounded-xl text-white">
+                <i data-lucide="library" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xl font-extrabold tracking-tight">SBB3 <span class="text-blue-600">LMS</span></span>
+        </div>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#" class="hover:text-blue-600 transition-colors">Catalog</a>
+            <a href="#" class="hover:text-blue-600 transition-colors">Digital Resources</a>
+            <a href="#" class="hover:text-blue-600 transition-colors">Events</a>
+        </div>
+        <div class="flex items-center space-x-4">
+            <a href="Login.html" class="px-5 py-2.5 font-semibold hover:text-blue-600 transition-colors">Sign In</a>
+            <a href="Register.html"
+                class="bg-slate-900 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-slate-800 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">Get
+                Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="flex-grow flex items-center justify-center px-6">
+        <div class="max-w-4xl text-center space-y-8 py-20">
+            <div
+                class="inline-flex items-center space-x-2 bg-blue-50 border border-blue-100 text-blue-700 px-4 py-1.5 rounded-full text-sm font-semibold mb-4">
+                <span class="relative flex h-2 w-2">
+                    <span
+                        class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                </span>
+                <span>Now powering 50+ Institutions</span>
+            </div>
+            <h1 class="text-6xl md:text-7xl font-extrabold tracking-tight leading-[1.1] text-slate-900">
+                Unlock a world of <br />
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Infinite
+                    Knowledge.</span>
+            </h1>
+            <p class="text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
+                Experience the next generation of library management. Effortlessly manage books, track reservations, and
+                empower your learning journey with our state-of-the-art platform.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-4 pt-4">
+                <a href="Register.html"
+                    class="w-full sm:w-auto bg-blue-600 text-white px-8 py-4 rounded-2xl font-bold flex items-center justify-center space-x-2 hover:bg-blue-700 transition-all shadow-xl shadow-blue-200 group">
+                    <span>Create Your Account</span>
+                    <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+                <a href="Login.html"
+                    class="w-full sm:w-auto bg-white border border-slate-200 px-8 py-4 rounded-2xl font-bold hover:bg-slate-50 transition-all">
+                    View Catalog
+                </a>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 pt-16 opacity-50 border-t border-slate-200">
+                <div class="flex flex-col items-center">
+                    <span class="text-3xl font-bold">50k+</span>
+                    <span class="text-sm font-medium">Total Books</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <span class="text-3xl font-bold">12k+</span>
+                    <span class="text-sm font-medium">Active Users</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <span class="text-3xl font-bold">99.9%</span>
+                    <span class="text-sm font-medium">Uptime</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <span class="text-3xl font-bold">24/7</span>
+                    <span class="text-sm font-medium">Access</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="p-8 border-t border-slate-200 text-center text-slate-500 text-sm font-medium">
+        &copy; 2026 SBB3 Library Management System. Crafted for Excellence.
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
